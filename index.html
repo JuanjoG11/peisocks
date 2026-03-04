@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PEI SOCKS | Tienda Oficial — Equipamiento Deportivo Colombia</title>
+    <meta name="description"
+        content="Medias Antideslizantes, Mangas Deportivas, Canilleras y Pantorrilleras. Envíos a toda Colombia. PEI SOCKS, Pereira.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ===================== INTRO LOADER ===================== -->
+    <div id="intro-loader">
+        <div class="intro-logo-container">
+            <img src="logo_brand.png" alt="PEI SOCKS INTRO" class="intro-logo">
+        </div>
+    </div>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar">
+        <div class="container navbar__inner">
+            <a href="#" class="navbar__logo">
+                <img src="logo_brand.png" alt="PEI SOCKS">
+            </a>
+            <ul class="navbar__links">
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#banners">Productos</a></li>
+                <li><a href="#feed">Feed</a></li>
+                <li><a href="#clientes">Clientes</a></li>
+            </ul>
+            <div class="navbar__right">
+                <button class="cart-btn" id="openCart" aria-label="Abrir carrito">
+                    <i class="fas fa-cart-shopping"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <a href="https://wa.link/emr3ye" class="btn btn--green">
+                    <i class="fab fa-whatsapp"></i> Comprar
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <header class="hero">
+        <div class="hero__content">
+            <div class="hero__eyebrow">
+                <span>Pereira · Colombia · Envíos Nacionales ✈️🇨🇴</span>
+            </div>
+            <h1><span class="blue">Lleva</span> Tu<br>Comodidad<br>Al 100</h1>
+            <p class="hero__desc">
+                Medias antideslizantes, mangas deportivas, canilleras personalizadas y más.
+                Equipo profesional para el jugador que da el 100 en cada partido.
+            </p>
+            <div class="hero__actions">
+                <a href="#catalogo" class="btn btn--primary">Ver Catálogo</a>
+                <button class="btn btn--outline" onclick="openCart()">
+                    <i class="fas fa-cart-shopping"></i> Mi Carrito
+                </button>
+            </div>
+        </div>
+        <div class="hero__image">
+            <img src="hero_bg.png" alt="Premium Soccer Stadium PEI SOCKS" class="hero__bg-img">
+            <div class="hero__logo-overlay">
+                <img src="logo_brand.png" alt="PEI SOCKS" class="hero__floating-logo">
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== STATS ===================== -->
+    <div class="stats-strip">
+        <div class="container stats-strip__grid">
+            <div class="stats-strip__item" data-aos>
+                <h3>30<span class="blue">K+</span></h3>
+                <p>Pares Vendidos</p>
+            </div>
+            <div class="stats-strip__item" data-aos>
+                <h3>12<span class="blue">K</span></h3>
+                <p>Seguidores</p>
+            </div>
+            <div class="stats-strip__item" data-aos>
+                <h3>24<span class="blue">H</span></h3>
+                <p>Envío Express</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== CATÁLOGO + CARRITO ===================== -->
+    <section id="catalogo" class="section catalog-section">
+        <div class="container">
+            <div class="catalog-section__header" data-aos>
+                <span class="section-label">Catálogo Oficial 2026</span>
+                <h2>Agrega Tu<br><span class="blue">Pedido</span></h2>
+            </div>
+
+            <div class="catalog-grid" id="catalogGrid">
+                <!-- Las tarjetas se generan con JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== BANNERS PRODUCTOS ===================== -->
+    <section id="banners">
+        <div class="banner">
+            <img src="medias_largo.jpg" alt="" class="banner__bg">
+            <div class="banner__overlay"></div>
+            <div class="container">
+                <div class="banner__content" data-aos>
+                    <span class="section-label">Tracción al máximo</span>
+                    <h2>Medias<br><span class="blue">Antidesliz</span></h2>
+                    <p>Tecnología de agarre que elimina el movimiento dentro del guayo. Más control, más potencia, menos
+                        ampollas.</p>
+                    <a href="#catalogo" class="btn btn--primary">Agregar al Carrito <i
+                            class="fas fa-arrow-down"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="banner banner--reverse">
+            <img src="mangas.png" alt="" class="banner__bg">
+            <div class="banner__overlay"></div>
+            <div class="container">
+                <div class="banner__content" data-aos>
+                    <span class="section-label">Protección y estilo</span>
+                    <h2>Mangas<br><span class="blue">Deportivas</span></h2>
+                    <p>6 colores para combinar con tu uniforme. Compresión suave que te soporta los 90 minutos.</p>
+                    <a href="#catalogo" class="btn btn--primary">Agregar al Carrito <i
+                            class="fas fa-arrow-down"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="banner">
+            <img src="canilleras_sizes.png" alt="" class="banner__bg">
+            <div class="banner__overlay"></div>
+            <div class="container">
+                <div class="banner__content" data-aos>
+                    <span class="section-label">Disponibles en 3 tallas</span>
+                    <h2>Canilleras<br><span class="blue">Custom</span></h2>
+                    <p>Con tus fotos, tu nombre o tu escudo. Diseño único, sin costo extra. Protección que también habla
+                        de ti.</p>
+                    <a href="#catalogo" class="btn btn--primary">Personalizar <i class="fas fa-arrow-down"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="banner banner--reverse">
+            <img src="pantorrilleras.png" alt="" class="banner__bg">
+            <div class="banner__overlay"></div>
+            <div class="container">
+                <div class="banner__content" data-aos>
+                    <span class="section-label">Compresión profesional</span>
+                    <h2>Pantorrilleras<br><span class="blue">Pro</span></h2>
+                    <p>Mejoran la circulación y reducen la fatiga muscular. Entrená más duro, recuperate más rápido.</p>
+                    <a href="#catalogo" class="btn btn--primary">Agregar al Carrito <i
+                            class="fas fa-arrow-down"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== INSTAGRAM FEED ===================== -->
+    <section id="feed" class="section insta-section">
+        <div class="container">
+            <div class="insta-section__header" data-aos>
+                <div>
+                    <span class="section-label">Síguenos @peisocks</span>
+                    <h2>En <span class="blue">Instagram</span></h2>
+                </div>
+                <a href="https://www.instagram.com/peisocks/" class="btn btn--outline" target="_blank">
+                    <i class="fab fa-instagram"></i> Ver Perfil
+                </a>
+            </div>
+            <div class="insta-grid" data-aos>
+                <div class="insta-grid__item"><img src="pantorrilleras.png" alt="Feed">
+                    <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="insta-grid__item"><img src="mangas.png" alt="Feed">
+                    <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="insta-grid__item"><img src="medias_largo.jpg" alt="Feed">
+                    <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="insta-grid__item"><img src="canilleras_sizes.png" alt="Feed">
+                    <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+                </div>
+                <div class="insta-grid__item"><img src="mangas.png" alt="Feed">
+                    <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TESTIMONIOS ===================== -->
+    <section id="clientes" class="section testimonials-section">
+        <div class="container">
+            <h2 data-aos>Lo Que Dicen<br><span class="blue">Nuestros Atletas</span></h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos>
+                    <div class="stars">★★★★★</div>
+                    <blockquote>"Las mejores medias del eje cafetero. La diferencia en el primer cambio de ritmo es
+                        brutal. Totalmente recomendado."</blockquote>
+                    <div class="testimonial-author">Sebastián · Pereira</div>
+                </div>
+                <div class="testimonial-card" data-aos>
+                    <div class="stars">★★★★★</div>
+                    <blockquote>"Las mini-canilleras son otro nivel, ya no molestan para nada durante el partido.
+                        Increíble calidad."</blockquote>
+                    <div class="testimonial-author">Carlos · Manizales</div>
+                </div>
+                <div class="testimonial-card" data-aos>
+                    <div class="stars">★★★★★</div>
+                    <blockquote>"Mi canillera personalizada quedó mejor de lo que esperaba. La rapidez del envío también
+                        excelente. ¡Seré cliente siempre!"</blockquote>
+                    <div class="testimonial-author">Andrés · Medellín</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <img src="logo_brand.png" alt="PEI SOCKS Logo">
+                    <p>Equipamiento deportivo profesional desde Pereira, Colombia. Envíos a todo el territorio nacional.
+                        Lleva tu comodidad al 100.</p>
+                </div>
+                <div>
+                    <p class="footer__heading">Catálogo</p>
+                    <ul class="footer__links">
+                        <li><a href="#catalogo">Medias Antideslizantes</a></li>
+                        <li><a href="#catalogo">Mangas Deportivas</a></li>
+                        <li><a href="#catalogo">Canilleras</a></li>
+                        <li><a href="#catalogo">Pantorrilleras</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer__heading">Contacto</p>
+                    <ul class="footer__links">
+                        <li><a href="https://wa.link/emr3ye">WhatsApp</a></li>
+                        <li><a href="https://www.instagram.com/peisocks/">Instagram</a></li>
+                        <li><a href="#">Pereira, Risaralda</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 PEI SOCKS. Todos los derechos reservados.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/peisocks/" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://wa.link/emr3ye" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== WHATSAPP FLOAT ===================== -->
+    <a href="https://wa.link/emr3ye" class="wa-float" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ===================== CARRITO DRAWER ===================== -->
+    <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer__header">
+            <span class="cart-drawer__title">🛒 Mi Pedido</span>
+            <button class="cart-close" onclick="closeCart()" aria-label="Cerrar"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty">
+                <i class="fas fa-cart-shopping"></i>
+                <p>Tu carrito está vacío</p>
+            </div>
+        </div>
+        <div class="cart-drawer__footer" id="cartFooter" style="display:none;">
+            <div class="cart-summary">
+                <div class="cart-summary__row"><span>Productos</span><span id="cartCount">0 items</span></div>
+                <div class="cart-summary__row"><span>Envío</span><span>A coordinar por WhatsApp</span></div>
+                <div class="cart-summary__total">
+                    <span>Total Items</span>
+                    <span id="cartTotal">0</span>
+                </div>
+            </div>
+            <button class="wa-checkout" id="waCheckout" onclick="checkoutWhatsApp()">
+                <i class="fab fa-whatsapp" style="font-size:1.3rem;"></i>
+                FINALIZAR POR WHATSAPP
+            </button>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script>
+        // =============================
+        // PRODUCTOS
+        // =============================
+        const products = [
+            {
+                id: 1,
+                name: "Medias Antideslizantes",
+                subtitle: "Largo Completo",
+                image: "medias_largo.jpg",
+                colors: [
+                    { name: "Negro", hex: "#111", border: "#555" },
+                    { name: "Blanco", hex: "#fff", border: "#ccc" },
+                    { name: "Rojo", hex: "#dc2626" },
+                    { name: "Azul Rey", hex: "#1e40af" },
+                    { name: "Azul Oscuro", hex: "#1e3a8a" },
+                    { name: "Amarillo", hex: "#eab308" },
+                ]
+            },
+            {
+                id: 2,
+                name: "Mangas Deportivas",
+                subtitle: "Compresión",
+                image: "mangas.png",
+                colors: [
+                    { name: "Blanco", hex: "#fff", border: "#ccc" },
+                    { name: "Negro", hex: "#111", border: "#555" },
+                    { name: "Celeste", hex: "#7dd3fc" },
+                    { name: "Rosado", hex: "#f472b6" },
+                    { name: "Beige", hex: "#d4b483" },
+                    { name: "Gris", hex: "#9ca3af" },
+                ]
+            },
+            {
+                id: 3,
+                name: "Canilleras",
+                subtitle: "3 Tallas · Custom",
+                image: "canilleras_sizes.png",
+                colors: [
+                    { name: "Blanco" }, { name: "Negro" }, { name: "Rojo" },
+                    { name: "Azul" }, { name: "Naranja" }, { name: "Verde" },
+                    { name: "Amarillo" }, { name: "Rosa" },
+                ]
+            },
+            {
+                id: 4,
+                name: "Pantorrilleras",
+                subtitle: "De Compresión",
+                image: "pantorrilleras.png",
+                colors: [
+                    { name: "Blanco", hex: "#fff", border: "#ccc" },
+                ]
+            }
+        ];
+
+        // =============================
+        // CARRITO STATE
+        // =============================
+        let cart = [];
+
+        function getCartKey(productId, colorName) {
+            return `${productId}__${colorName}`;
+        }
+
+        // =============================
+        // RENDERIZAR CATÁLOGO
+        // =============================
+        function renderCatalog() {
+            const grid = document.getElementById('catalogGrid');
+            grid.innerHTML = products.map(p => `
+        <div class="catalog-card" data-aos>
+            <div class="catalog-card__img">
+                <img src="${p.image}" alt="${p.name}">
+            </div>
+            <div class="catalog-card__body">
+                <div>
+                    <p class="catalog-card__title">${p.name}</p>
+                    <p style="font-size:.75rem;color:rgba(255,255,255,.4);letter-spacing:2px;text-transform:uppercase;margin-bottom:.8rem;">${p.subtitle}</p>
+                </div>
+
+                <div>
+                    <p style="font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:.5rem;">Color</p>
+                    <select id="color-${p.id}" style="width:100%;background:#1a1a1a;border:1px solid rgba(255,255,255,.1);color:#fff;padding:.6rem .9rem;border-radius:8px;font-size:.85rem;cursor:pointer;outline:none;">
+                        ${p.colors.map(c => `<option value="${c.name}">${c.name}</option>`).join('')}
+                    </select>
+                </div>
+
+                <div class="card-controls">
+                    <div class="qty-control">
+                        <button class="qty-btn" onclick="changeCardQty(${p.id}, -1)">−</button>
+                        <span class="qty-num" id="qty-${p.id}">1</span>
+                        <button class="qty-btn" onclick="changeCardQty(${p.id}, +1)">+</button>
+                    </div>
+                    <button class="btn btn--add" id="addBtn-${p.id}" onclick="addToCart(${p.id})" style="flex:1;">
+                        <i class="fas fa-cart-shopping"></i> Agregar
+                    </button>
+                </div>
+            </div>
+        </div>
+    `).join('');
+
+            // Re-observe AOS
+            document.querySelectorAll('[data-aos]').forEach(el => aosObserver.observe(el));
+        }
+
+        const cardQtys = { 1: 1, 2: 1, 3: 1, 4: 1 };
+
+        function changeCardQty(id, delta) {
+            cardQtys[id] = Math.max(1, (cardQtys[id] || 1) + delta);
+            document.getElementById(`qty-${id}`).textContent = cardQtys[id];
+        }
+
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            const colorEl = document.getElementById(`color-${productId}`);
+            const colorName = colorEl ? colorEl.value : product.colors[0].name;
+            const qty = cardQtys[productId] || 1;
+            const key = getCartKey(productId, colorName);
+            const existing = cart.find(i => i.key === key);
+            if (existing) {
+                existing.qty += qty;
+            } else {
+                cart.push({ key, productId, name: product.name, subtitle: product.subtitle, image: product.image, color: colorName, qty });
+            }
+
+            // Button feedback
+            const btn = document.getElementById(`addBtn-${productId}`);
+            btn.innerHTML = '<i class="fas fa-check"></i> Agregado';
+            btn.classList.add('added');
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fas fa-cart-shopping"></i> Agregar';
+                btn.classList.remove('added');
+            }, 1500);
+
+            // Reset UI and internal state for this card
+            cardQtys[productId] = 1;
+            document.getElementById(`qty-${productId}`).textContent = 1;
+
+            updateCartUI();
+            showToast(`✅ ${product.name} (${colorName}) agregado`);
+            openCart();
+        }
+
+        // =============================
+        // CART UI
+        // =============================
+        function updateCartUI() {
+            const totalQty = cart.reduce((sum, i) => sum + i.qty, 0);
+            const badge = document.getElementById('cartBadge');
+            badge.textContent = totalQty;
+            badge.classList.toggle('show', totalQty > 0);
+
+            const cartItemsEl = document.getElementById('cartItems');
+            const emptyEl = document.getElementById('cartEmpty');
+            const footerEl = document.getElementById('cartFooter');
+            const countEl = document.getElementById('cartCount');
+            const totalEl = document.getElementById('cartTotal');
+
+            if (cart.length === 0) {
+                cartItemsEl.innerHTML = '';
+                cartItemsEl.appendChild(emptyEl);
+                emptyEl.style.display = 'flex';
+                footerEl.style.display = 'none';
+                return;
+            }
+
+            emptyEl.style.display = 'none';
+            footerEl.style.display = 'block';
+            countEl.textContent = `${totalQty} item${totalQty !== 1 ? 's' : ''}`;
+            totalEl.textContent = `${totalQty} unidad${totalQty !== 1 ? 'es' : ''}`;
+
+            cartItemsEl.innerHTML = cart.map(item => `
+        <div class="cart-item" id="item-${item.key}">
+            <div class="cart-item__img">
+                <img src="${item.image}" alt="${item.name}">
+            </div>
+            <div>
+                <p class="cart-item__name">${item.name}</p>
+                <p class="cart-item__color">${item.subtitle} · ${item.color}</p>
+                <div class="cart-item__controls">
+                    <button class="cart-item__qty-btn" onclick="changeCartQty('${item.key}', -1)">−</button>
+                    <span class="cart-item__qty">${item.qty}</span>
+                    <button class="cart-item__qty-btn" onclick="changeCartQty('${item.key}', +1)">+</button>
+                </div>
+            </div>
+            <button class="cart-item__remove" onclick="removeFromCart('${item.key}')" title="Eliminar">
+                <i class="fas fa-trash-alt"></i>
+            </button>
+        </div>
+    `).join('');
+        }
+
+        function changeCartQty(key, delta) {
+            const item = cart.find(i => i.key === key);
+            if (!item) return;
+            item.qty = Math.max(1, item.qty + delta);
+            updateCartUI();
+        }
+
+        function removeFromCart(key) {
+            cart = cart.filter(i => i.key !== key);
+            updateCartUI();
+        }
+
+        // =============================
+        // CART DRAWER
+        // =============================
+        function openCart() {
+            document.getElementById('cartOverlay').classList.add('open');
+            document.getElementById('cartDrawer').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCart() {
+            document.getElementById('cartOverlay').classList.remove('open');
+            document.getElementById('cartDrawer').classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('openCart').addEventListener('click', openCart);
+
+        // =============================
+        // CHECKOUT WHATSAPP
+        // =============================
+        function checkoutWhatsApp() {
+            if (cart.length === 0) return;
+            const phone = '573122270930'; // número real PEI SOCKS
+
+            let msg = '¡Hola! 👋 Quiero hacer el siguiente pedido:\n\n';
+            msg += '🛒 *MI PEDIDO PEI SOCKS*\n';
+            msg += '━━━━━━━━━━━━━━━━━━━━\n';
+
+            cart.forEach((item, idx) => {
+                msg += `\n${idx + 1}. *${item.name}* (${item.subtitle})\n`;
+                msg += `   🎨 Color: ${item.color}\n`;
+                msg += `   📦 Cantidad: ${item.qty}\n`;
+            });
+
+            const totalQty = cart.reduce((s, i) => s + i.qty, 0);
+            msg += `\n━━━━━━━━━━━━━━━━━━━━\n`;
+            msg += `📦 Total: *${totalQty} unidad${totalQty !== 1 ? 'es' : ''}*\n\n`;
+            msg += `📍 ¿Cuál es el valor y cómo coordino el envío? Gracias! 🙏`;
+
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`;
+            window.open(url, '_blank');
+        }
+
+        // =============================
+        // TOAST
+        // =============================
+        let toastTimer;
+        function showToast(msg) {
+            const t = document.getElementById('toast');
+            t.textContent = msg;
+            t.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => t.classList.remove('show'), 2500);
+        }
+
+        // =============================
+        // INTRO ANIMATION
+        // =============================
+        window.addEventListener('load', () => {
+            // Disable scroll while intro is playing
+            document.body.style.overflow = 'hidden';
+
+            const loader = document.getElementById('intro-loader');
+
+            // After 1.8 seconds (when animation finishes), hide the loader
+            setTimeout(() => {
+                loader.classList.add('fade-out');
+                document.body.style.overflow = ''; // Re-enable scroll
+
+                // Remove from DOM after fade transition
+                setTimeout(() => {
+                    loader.style.display = 'none';
+                }, 600);
+            }, 1800);
+        });
+
+        // =============================
+        // AOS (scroll animations)
+        // =============================
+        const aosObserver = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('[data-aos]').forEach(el => aosObserver.observe(el));
+
+        // =============================
+        // INIT
+        // =============================
+        renderCatalog();
+        updateCartUI();
+    </script>
+</body>
+
+</html>
+```
